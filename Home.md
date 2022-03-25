@@ -1,1 +1,1 @@
-Welcome to the mycomicsmanager-web wiki!
+Welcome to the mycomicsmanager wiki!
