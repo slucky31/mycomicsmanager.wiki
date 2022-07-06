@@ -1,6 +1,9 @@
 ## Configuration pour Caddy
 
-`docker network create caddy`
+```
+docker network create caddy
+docker volume create --name=caddy_data
+```
 
 pour lister les networks existants
 
