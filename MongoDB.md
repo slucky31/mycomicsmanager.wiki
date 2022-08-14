@@ -18,14 +18,14 @@ Exemple : Ajouter le champ ImportStatus à la valeur IMPORTED à tous les enregi
 
 ```
 use ComicsDb
-db.Comics.updateMany({}, [{"$set" : {"ImportStatus": "IMPORTED"}}])
+db.Comics.updateMany({}, [{"$set" : {"ImportStatus": 200}}])
 ```
 
 ## Changer le statut suite à des problèmes de conversion WebP
 
 ```
 use ComicsDb
-db.Comics.updateMany({ImportMessage: {$regex:".*La conversion des images en WebP a échoué.*"}}, [{"$set" : {"ImportStatus": "IMPORTED"}}])
+db.Comics.updateMany({ImportMessage: {$regex:".*La conversion des images en WebP a échoué.*"}}, [{"$set" : {"ImportStatus": 200}}])
 ```
 
 
