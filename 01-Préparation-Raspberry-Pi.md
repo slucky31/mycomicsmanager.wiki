@@ -38,7 +38,7 @@ ssh-copy-id -i ~/.ssh/id_dsa.pub {user}@{IP-ADDRESS-OR-FQDN}
 ## Installation des logiciels de bases
 
 ```
-sudo apt-get install -y htop vim
+sudo apt-get install -y htop vim git
 ``` 
 
 ## Configuration système
