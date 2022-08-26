@@ -47,11 +47,11 @@ sudo apt-get install -y htop vim git
 sudo raspi-config
 ```
 
-1. Changer le mot de passe
-1. Changer le locale a fr_fr_UTF8
-1. Changer le TimeZone
-1. Changer le nom de la machine
-1. Expanding the usable space : 7.Advanced Options > A1.Expand FileSystem
+1. Changer le mot de passe : 1. Sytem Options > S3 Password
+1. Changer le locale a fr_fr_UTF8 : 5.Localisation Options > L1 Locale
+1. Changer le TimeZone : 5.Localisation Options > L2 Timezone
+1. Changer le nom de la machine : : 1. Sytem Options > S4 Hostname
+1. Expanding the usable space : 6.Advanced Options > A1.Expand FileSystem
 
 ## Configuration SSH
 
