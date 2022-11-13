@@ -57,3 +57,17 @@ db.Comics.aggregate(
     }}
 )
 ```
+## Rechercher/Remplacer dans un champ
+
+Dans les enregistrements en erreur, remplacer pdf par cbz dans le champ EbookName
+```
+use ComicsDb
+db.Comics.updateMany(
+  { ImportStatus: 500 },
+  [{
+    $set: { EbookName: {
+      $replaceOne: { input: "$EbookName", find: "cbr", replacement: "cbz" }
+    }}
+  }]
+)
+```
