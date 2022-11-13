@@ -34,3 +34,26 @@ db.Comics.updateMany({ImportMessage: {$regex:".*La conversion des images en WebP
 use ComicsDb
 db.Comics.updateMany({EbookPath: null}, [{"$set" : {"EbookPath": "$EbookName"}}])
 ```
+
+## Rercher les doublons sur le champs EbookName
+
+```
+use ComicsDb
+db.Comics.aggregate(
+    { $group: { 
+        // Group by fields to match on (a,b)
+        _id: { EbookName: "$EbookName" },
+
+        // Count number of matching docs for the group
+        count: { $sum:  1 },
+
+        // Save the _id for matching docs
+        docs: { $push: "$EBookName" }
+    }},
+
+    // Limit results to duplicates (more than 1 match) 
+    { $match: {
+        count: { $gt : 1 }
+    }}
+)
+```
