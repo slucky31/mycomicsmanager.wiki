@@ -28,4 +28,9 @@ use ComicsDb
 db.Comics.updateMany({ImportMessage: {$regex:".*La conversion des images en WebP a échoué.*"}}, [{"$set" : {"ImportStatus": 200}}])
 ```
 
+## Remplir le champ null EbookPath avec la valuer du champ EbookName
 
+```
+use ComicsDb
+db.Comics.updateMany({EbookPath: null}, [{"$set" : {"EbookPath": "$EbookName"}}])
+```
