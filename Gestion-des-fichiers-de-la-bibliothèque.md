@@ -16,3 +16,8 @@ Source : [https://ostechnix.com/find-files-bigger-smaller-x-size-linux/](https:/
 ```
 find . -type f -size +5M -size -50M -exec mv -t ../tmp {} +
 ```
+
+## Rechercher un fichier en case non sensitif et afficher sa taille
+```
+find . -type f -iname "*<search>*" -exec du -sh {} \;
+```
