@@ -12,3 +12,8 @@ rclone lsd gdrive:
 ```
 rclone copy -P gdrive:<dir> .
 ```
+
+# Copier un répertoire de la librairie vers Google Drive
+```
+rclone copy -P <file> gdrive:<dir>
+```
