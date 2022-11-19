@@ -3,6 +3,11 @@
 rclone ls gdrive:
 ```
 
+# Lister les répertoires distants
+```
+rclone lsd gdrive:
+```
+
 # Copier un répertoire de Google Drive vers la librairie
 ```
 rclone copy -P gdrive:<dir> .
