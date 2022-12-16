@@ -57,6 +57,51 @@ db.Comics.aggregate(
     }}
 )
 ```
+
+## Rercher les doublons sur le champs EbookPath et les supprimer
+
+```
+var removeList = db.Comics.aggregate(
+    { $group: { 
+        // Group by fields to match on (a,b)
+        _id: { EbookPath: "$EbookPath" },
+
+        // Save the _id for matching docs
+        doc: {$first: "$$ROOT"},
+        remove: {$push: "$_id"}
+    }},
+
+    {
+    $set: {
+      remove: {
+        $filter: {
+          input: "$remove",
+          cond: {$ne: ["$$this", "$doc._id"]}
+        }
+      }
+    }
+  },
+  {$group: {_id: 0, remove: { $push: "$remove"}}},
+  {$set: { _id: "$$REMOVE",
+     remove: {
+        $reduce: {
+          input: "$remove",
+          initialValue: [],
+          in: {$concatArrays: ["$$value", "$$this"]}
+        }
+      }
+    }
+  }
+)
+
+removeList
+
+db.Comics.deleteOne( { "_id" : ObjectId("63795dc129344e437f554cf5") } );
+```
+
+
+
+
 ## Rechercher/Remplacer dans un champ
 
 Dans les enregistrements en erreur, remplacer pdf par cbz dans le champ EbookName
