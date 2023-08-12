@@ -2,14 +2,15 @@
 
 Ajouter le français comme langage pack
 
-# Installation de choco
+# Installation de scoop
 
-https://chocolatey.org/install
+https://scoop.sh/#/
 
 # Installation des logiciels
 
 ```
-choco install notepadplusplus vscode git gitkraken 7zip
+scoop bucket add extras
+scoop install notepadplusplus git vscode 7zip gitkraken responsively mongodb-compass rider caffeine windows-terminal terminal-icons dotnet-sdk spotify meld
 ```
 
 # Installation de visual studio
