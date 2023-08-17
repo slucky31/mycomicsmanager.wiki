@@ -81,3 +81,8 @@ Ouvrir **Windows Terminal** Settings.
             },
 ```
 Sauvegarder
+
+# Installation des autres logiciels
+
+* CDispolayEx
+* MiPony
