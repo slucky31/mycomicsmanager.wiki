@@ -37,12 +37,6 @@ Ajouter le répretoire d'install dans le PATH
 
 Version de .Net SDK : https://dotnet.microsoft.com/download/dotnet-core
 
-# Windows Terminal
-
-```
-choco install microsoft-windows-terminal
-```
-
 ## Customise Prompt
 
 Source : [https://gist.github.com/RomelSan/1698b83ad2b07dd8a52e7191d1a0e907](https://gist.github.com/RomelSan/1698b83ad2b07dd8a52e7191d1a0e907)
