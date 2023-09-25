@@ -11,7 +11,7 @@ https://scoop.sh/#/
 ```
 scoop install git
 scoop bucket add extras
-scoop install googlechrome notepadplusplus git vscode 7zip gitkraken responsively mongodb-compass rider caffeine windows-terminal terminal-icons dotnet-sdk spotify meld
+scoop install googlechrome notepadplusplus git vscode 7zip gitkraken responsively mongodb-compass caffeine windows-terminal terminal-icons dotnet-sdk spotify meld vlc
 ```
 
 # Installation de visual studio
