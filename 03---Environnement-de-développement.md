@@ -25,6 +25,9 @@ Step 02. Check the Package Source(s). As you can see, the package source is here
 Step 03. Install the nuget.org as package source and then 'Clear All Nuget Cache(s)' and then restore the packages. The error will go away.
 * Source : [https://api.nuget.org/v3/index.json](https://api.nuget.org/v3/index.json)
 * [Pour plus de détails : StackOverflow](https://stackoverflow.com/questions/52376567/how-to-resolve-unable-to-find-package-nuget-error)
+# Extension Visual Studio
+- SonarLint
+
 
 # Installation de .Net Framework
 
