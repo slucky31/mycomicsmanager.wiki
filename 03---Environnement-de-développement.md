@@ -90,5 +90,5 @@ Sauvegarder
 
 # Installation des autres logiciels
 
-* CDispolayEx
+* CDisplayEx
 * MiPony
