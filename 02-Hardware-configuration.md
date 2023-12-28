@@ -43,7 +43,7 @@ sudo vi /etc/ssh/sshd_config
 `#Port 22` devient `Port <Numéro de port>`
 
 ```
-sudo service ssh restart
+sudo systemctl restart sshd
 netstat -tnl | grep 22
 ```
 
