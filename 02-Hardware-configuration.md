@@ -1,16 +1,14 @@
 ## Configuration
 
-Serveur : Raspberry 4
-OS : Ubuntu Server 22.04.3 LTS 64 bits
+Raspberry Pi 4
+Ubuntu Server 22.04.3 LTS 64 bits
 
 ## Mise à jour
 
 ```
 sudo apt update
-sudo apt full-upgrade
+sudo apt upgrade
 ```
-
-Source: [https://www.raspberrypi.org/documentation/raspbian/updating.md](https://www.raspberrypi.org/documentation/raspbian/updating.md)
 
 ## Génération d'une clé SSH
 
@@ -45,12 +43,6 @@ sudo apt-get install -y htop vim git
 ```
 sudo raspi-config
 ```
-
-1. Changer le mot de passe : 1. Sytem Options > S3 Password
-1. Changer le locale a fr_fr_UTF8 : 5.Localisation Options > L1 Locale
-1. Changer le TimeZone : 5.Localisation Options > L2 Timezone
-1. Changer le nom de la machine : : 1. Sytem Options > S4 Hostname
-1. Expanding the usable space : 6.Advanced Options > A1.Expand FileSystem
 
 ## Configuration SSH
 
