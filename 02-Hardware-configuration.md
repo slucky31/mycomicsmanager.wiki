@@ -32,18 +32,6 @@ Sous Linux / Mac
 ssh-copy-id -i ~/.ssh/id_dsa.pub {user}@{IP-ADDRESS-OR-FQDN}
 ```
 
-## Installation des logiciels de bases
-
-```
-sudo apt-get install -y htop vim git
-``` 
-
-## Configuration système
-
-```
-sudo raspi-config
-```
-
 ## Configuration SSH
 
 Changement du port par défaut
