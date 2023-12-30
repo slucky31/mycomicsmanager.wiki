@@ -1,3 +1,10 @@
+## Global
+
+# Serilog
+
+[https://mohsen.es/configuring-serilog-through-appsettings-json-file-33b26594bb46](https://mohsen.es/configuring-serilog-through-appsettings-json-file-33b26594bb46)
+
+
 # Web
 - https://github.com/Tewr/BlazorFileReader
 
