@@ -56,22 +56,24 @@ Changement du port par défaut
 sudo vi /etc/ssh/sshd_config
 ```
 
-`#Port 22` devient `Port <Numéro de port>`
+[Socket]
+ListenStream=7880
 
 ```
-sudo service ssh restart
+sudo systemctl daemon-reload
+sudo systemctl restart ssh.socket
+sudo ufw allow 7880/tcp
 netstat -tnl | grep 22
+netstat -tnl | grep 7880
 ```
 
-Noralement, la dernière commande ne produit pas de résultats.
-
-## Installer docker 
+## Installer podman
 
 ```
-curl -fsSL https://get.docker.com -o get-docker.sh
-sudo sh get-docker.sh
-sudo usermod -aG docker pi
+sudo apt-get update
+sudo apt-get -y install podman
 ```
+Source : https://podman.io/docs/installation
 
 ## Mise  à jour automatique
 
