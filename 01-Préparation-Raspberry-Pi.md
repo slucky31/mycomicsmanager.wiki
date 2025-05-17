@@ -12,6 +12,13 @@ sudo apt full-upgrade
 ```
 Source: [https://www.raspberrypi.org/documentation/raspbian/updating.md](https://www.raspberrypi.org/documentation/raspbian/updating.md)
 
+## Installation de packages
+
+```
+sudo apt install net-tools
+```
+
+
 ## Echange de clés SSH
 
 Les termes entre `{}` sont à remplacer par la valeur adéquate.
