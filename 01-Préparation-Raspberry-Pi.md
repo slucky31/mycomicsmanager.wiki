@@ -10,14 +10,7 @@ Pour activer ssh au premier boot, il fat ajouter un fichier vide `ssh` à la rac
 sudo apt update
 sudo apt full-upgrade
 ```
-
 Source: [https://www.raspberrypi.org/documentation/raspbian/updating.md](https://www.raspberrypi.org/documentation/raspbian/updating.md)
-
-## Génération d'une clé SSH
-
-```
-ssh-keygen
-```
 
 ## Echange de clés SSH
 
@@ -34,12 +27,6 @@ Sous Linux / Mac
 ```
 ssh-copy-id -i ~/.ssh/id_dsa.pub {user}@{IP-ADDRESS-OR-FQDN}
 ```
-
-## Installation des logiciels de bases
-
-```
-sudo apt-get install -y htop vim git
-``` 
 
 ## Configuration système
 
