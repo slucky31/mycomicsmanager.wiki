@@ -53,11 +53,15 @@ sudo raspi-config
 Changement du port par défaut
 
 ```
-sudo vi /etc/ssh/sshd_config
+ sudo systemctl edit ssh.socket
 ```
 
+Ajouter le texte suivant dans le fichier :
+```
 [Socket]
+ListenStream=
 ListenStream=7880
+```
 
 ```
 sudo systemctl daemon-reload
