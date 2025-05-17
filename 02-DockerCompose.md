@@ -84,5 +84,5 @@ Portainer doit être accessible à l'adresse <http://[IP]:9000/>
 ## Lancer en mode daemon
 
 ```
-sudo docker-compose up -d
+sudo docker compose up -d
 ```
