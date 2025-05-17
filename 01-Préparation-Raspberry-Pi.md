@@ -31,6 +31,7 @@ ssh-copy-id -i ~/.ssh/id_dsa.pub {user}@{IP-ADDRESS-OR-FQDN}
 ## Configuration système
 
 ```
+sudo apt-get install raspi-config
 sudo raspi-config
 ```
 
