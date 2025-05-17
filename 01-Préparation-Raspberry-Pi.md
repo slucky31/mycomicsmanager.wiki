@@ -60,7 +60,7 @@ Ajouter le texte suivant dans le fichier :
 ```
 [Socket]
 ListenStream=
-ListenStream=7880
+ListenStream=<PORT>
 ```
 
 ```
@@ -68,7 +68,7 @@ sudo systemctl daemon-reload
 sudo systemctl restart ssh.socket
 sudo ufw allow 7880/tcp
 netstat -tnl | grep 22
-netstat -tnl | grep 7880
+netstat -tnl | grep <PORT>
 ```
 
 Source : https://lafibre.info/serveur-linux/changer-le-port-de-ssh-ubuntu-24-04/
